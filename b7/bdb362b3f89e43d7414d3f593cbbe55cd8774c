@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_b8cfca41a64767::t_acf2e7a6bb1500 1-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b7bdb362b3f89e43d7414d3f593cbbe55cd8774c",
+  "prompts": {},
+  "sessions": {
+    "s_b8cfca41a64767": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "45df2e50-6e53-456b-a5cf-adb87d5a2357",
+        "model": "unknown"
+      },
+      "human_author": "Tathagata Dey <tathagata2403@gmail.com>"
+    }
+  }
+}
