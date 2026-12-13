@@ -1,0 +1,158 @@
+src/slate/anim/interpolate.py
+  s_b8cfca41a64767::t_b7bb315667bf28 1-9,12-31,36,39,44-49,51-73,78-80,82,84-95
+  s_b8cfca41a64767::t_13f6b4d6786312 50
+  s_b8cfca41a64767::t_114909cea8480c 32-35,37-38,40-43
+  s_b8cfca41a64767::t_1888b2b6463cce 74-77,81,83
+  s_b8cfca41a64767::t_010cb45903617c 10-11
+src/slate/render/project.py
+  s_b8cfca41a64767::t_7fd78597cc89c3 1-42
+.gitignore
+  s_b8cfca41a64767::t_6ba47bcfd282b6 1-30
+src/slate/anim/plan.py
+  s_b8cfca41a64767::t_fa96edf69474c6 45-51,54
+  s_b8cfca41a64767::t_727c22d93f2bc1 79,98-113
+  s_b8cfca41a64767::t_9348dab41dc604 120,126,131
+  s_b8cfca41a64767::t_4a7f58f8de64bb 143-149,154-159,164-184
+  s_b8cfca41a64767::t_e8ae9d6535ec7d 16,23-25
+  s_b8cfca41a64767::t_035bdcdf9f14b6 1-15,17-22,26-44,52-53,55-78,80-97,114-119,121-125,127-130,132-142,150-153,160-163
+src/slate/nodes/base.py
+  s_b8cfca41a64767::t_68e964b18bc6c5 1-14,17-35,42-72,81-121
+  s_b8cfca41a64767::t_905153ba5118f5 73-80
+  s_b8cfca41a64767::t_010cb45903617c 15-16
+  s_b8cfca41a64767::t_d208e648e558dd 36-41
+src/slate/render/skia_backend.py
+  s_b8cfca41a64767::t_5f71a49da9a904 1-220
+src/slate/cli/__init__.py
+  s_b8cfca41a64767::t_645a2d9e8ebd25 66-69,80,84-90
+  s_b8cfca41a64767::t_29fdb299dc56c2 1-65,70-79,81,83,91-169
+  s_b8cfca41a64767::t_1eb8fbf903cf42 82
+tests/test_plugins.py
+  s_b8cfca41a64767::t_f3f29136deece9 1-85
+src/slate/__init__.py
+  s_b8cfca41a64767::t_152d307fa0fba5 1-18,21-54
+  s_b8cfca41a64767::t_010cb45903617c 19-20
+src/slate/dsl/__init__.py
+  s_b8cfca41a64767::t_014563225ed300 1-23
+src/slate/color.py
+  s_b8cfca41a64767::t_3dd754124c5a57 1-76
+pyproject.toml
+  s_b8cfca41a64767::t_b61615b74eb749 1-62,64-76,80-82
+  s_b8cfca41a64767::t_e858d8016f574a 77,83
+  s_b8cfca41a64767::t_a039840cdc55b6 63
+  s_b8cfca41a64767::t_23b2962ed885ad 78-79,84
+docs/PLAN.md
+  s_b8cfca41a64767::t_81e96549438e8c 204-302
+  s_b8cfca41a64767::t_e1937087518794 501-504
+  s_b8cfca41a64767::t_934b82ebf71854 530-533
+  s_b8cfca41a64767::t_8e472de804d71f 27,483,642
+  s_b8cfca41a64767::t_a7923abfb343cb 510-515
+  s_b8cfca41a64767::t_a428b1425f7cb7 638-641
+  s_b8cfca41a64767::t_d600f2d9ba6629 367,370
+  s_b8cfca41a64767::t_65406884567a9c 507-509
+  s_b8cfca41a64767::t_e968fea5efff66 482,484,487-489,491-497
+  s_b8cfca41a64767::t_dfa615aa4b6ee4 12-13,17-21,24-26,28-32
+  s_b8cfca41a64767::t_697a20b5a1d1d1 556,561-563,567-572
+  s_b8cfca41a64767::t_7a6360d50c3d92 631-637
+  s_b8cfca41a64767::t_0458e4f1da099e 79,81-83,85-88,90-93
+  s_b8cfca41a64767::t_e528adbed52fb4 167-173
+  s_b8cfca41a64767::t_df501e216d6243 362-366,368-369,371-372,374-377
+  s_b8cfca41a64767::t_e5f783222f05c6 593-594
+  s_b8cfca41a64767::t_5b65b748068f0f 629
+  s_b8cfca41a64767::t_512aedfacc154a 330-346
+  s_b8cfca41a64767::t_54d44da1047f7a 38-78,80,84,89
+  s_b8cfca41a64767::t_cd2084d466fa0e 555
+  s_b8cfca41a64767::t_71be62dcd670ca 589
+  s_b8cfca41a64767::t_dcd604f3530c77 602-603,606-618
+  s_b8cfca41a64767::t_d5e95d81807151 519-521
+  s_b8cfca41a64767::t_6af5f366ea5752 1-11,14-16,22-23,33-37,94-166,174-203,303-329,347-361,373,378-392,394-395,399-407,413-481,485-486,490,498-500,505-506,516-518,522-529,534-554,557-560,564-566,573-588,590-592,595-601,604-605,619-628,630
+  s_b8cfca41a64767::t_f614a8fbde4ba9 393,396-398,408-412
+src/slate/media/__init__.py
+  s_b8cfca41a64767::t_4fcd6b5309297b 1-7
+src/slate/dsl/scene.py
+  s_b8cfca41a64767::t_29be8e3d3ef5ea 1-2,13-17,19,21-90,92-117,122-149,155-158,162-180,185-203,205-225,227-246,248-249,269-352
+  s_b8cfca41a64767::t_101ffffbce48cf 91,204,226
+  s_b8cfca41a64767::t_e74f8f6038f6b0 118-121
+  s_b8cfca41a64767::t_010cb45903617c 18,20
+  s_b8cfca41a64767::t_ccf61bcb4a7d56 3-12
+  s_b8cfca41a64767::t_f867b24ea33c7f 150-154,159-161
+  s_b8cfca41a64767::t_e7c6a2da745008 181-184
+  s_b8cfca41a64767::t_96dc0899bab6ad 247,250-268
+src/slate/geom.py
+  s_b8cfca41a64767::t_010cb45903617c 11
+  s_b8cfca41a64767::t_936b879217c713 1-10,12-145
+src/slate/anim/__init__.py
+  s_b8cfca41a64767::t_ec8ae1f21e294f 1-17
+tests/test_render.py
+  s_b8cfca41a64767::t_c0ae690783942d 1-92
+tests/test_ir.py
+  s_b8cfca41a64767::t_8c15c00ac31729 1-69
+src/slate/nodes/__init__.py
+  s_b8cfca41a64767::t_010cb45903617c 22
+  s_b8cfca41a64767::t_6b4d657751f5b8 1-4,6-21,23-30
+  s_b8cfca41a64767::t_ba54d849ac607b 5
+tests/test_dsl.py
+  s_b8cfca41a64767::t_67eceb1c6026eb 1-226
+src/slate/media/encode.py
+  s_b8cfca41a64767::t_0b95f617866e8c 94-97
+  s_b8cfca41a64767::t_bf765ed3ba9bec 1-93,98
+README.md
+  s_b8cfca41a64767::t_8df65dc6c86459 1-60
+tests/test_geom.py
+  s_b8cfca41a64767::t_e9d746e6d90759 1-61
+src/slate/render/backend.py
+  s_b8cfca41a64767::t_00d68a3889c4b2 1-105
+examples/hello.py
+  s_b8cfca41a64767::t_00350b8b8cf224 1-22
+tests/test_cli.py
+  s_b8cfca41a64767::t_e87f40c4170b92 1-95
+src/slate/render/__init__.py
+  s_b8cfca41a64767::t_cff856cad7eca1 1-17
+src/slate/anim/easing.py
+  s_b8cfca41a64767::t_010cb45903617c 6
+  s_b8cfca41a64767::t_db430953328a8e 1-5,7-63
+src/slate/ir/__init__.py
+  s_b8cfca41a64767::t_94e732b8e13ee4 90-95
+  s_b8cfca41a64767::t_f54a678ea5916f 118
+  s_b8cfca41a64767::t_7cdde19a234b2f 32-33
+  s_b8cfca41a64767::t_6c09d991ac46b1 1-31,34-89,96-117,119-132
+src/slate/nodes/builtin.py
+  s_b8cfca41a64767::t_95b7000b684237 28
+  s_b8cfca41a64767::t_005831f05a3b3a 1-27,29-65,67-91,93-117,119-139
+  s_b8cfca41a64767::t_2cf5eab81e60e2 66
+  s_b8cfca41a64767::t_1e77635e6e801f 92
+  s_b8cfca41a64767::t_d7b1cc5430fb86 118
+src/slate/pipeline.py
+  s_b8cfca41a64767::t_010cb45903617c 12,14
+  s_b8cfca41a64767::t_b1cae344239a3c 1-11,13,15-116
+.github/workflows/ci.yml
+  s_b8cfca41a64767::t_1b4bf10028371c 1-56
+tests/test_anim.py
+  s_b8cfca41a64767::t_5d228da592bc27 1-72
+LICENSE
+  s_b8cfca41a64767::t_2ad2cfc057afb0 1-21
+src/slate/registry.py
+  s_b8cfca41a64767::t_349b053e4fdfed 83-91
+  s_b8cfca41a64767::t_010cb45903617c 13-14
+  s_b8cfca41a64767::t_2c93d195ef7242 1-12,15-82,92-96
+docs/FEATURES.md
+  s_b8cfca41a64767::t_e20d1a0194def8 120-279
+  s_b8cfca41a64767::t_8b4b22d586b301 288-293
+  s_b8cfca41a64767::t_21be0536c8ffad 1-119,280-287,294-385,387-398
+  s_b8cfca41a64767::t_c6de88e9b06f19 386
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a8220fe8a75a50daab3905477b9944538c59bd78",
+  "prompts": {},
+  "sessions": {
+    "s_b8cfca41a64767": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "45df2e50-6e53-456b-a5cf-adb87d5a2357",
+        "model": "claude-opus-5"
+      },
+      "human_author": "Tathagata <tathagata2403@gmail.com>"
+    }
+  }
+}
