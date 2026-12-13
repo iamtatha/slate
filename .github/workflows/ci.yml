@@ -1,0 +1,72 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / py${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      # D2's claim is that `pip install` works with no system packages on any of the
+      # three platforms. This job is the thing that keeps that claim true, so it
+      # deliberately installs nothing via apt/brew/choco.
+      #
+      # Install into a venv rather than with --system: uv refuses --system against its
+      # own managed interpreters ("externally managed"), and without a venv the console
+      # scripts (ruff, pytest, slate) are not on PATH.
+      - name: Install
+        shell: bash
+        run: |
+          uv venv --python ${{ matrix.python }}
+          uv pip install -e ".[dev]"
+          # Windows uses .venv/Scripts, POSIX uses .venv/bin.
+          if [ -d .venv/bin ]; then
+            echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
+          else
+            echo "$PWD/.venv/Scripts" >> "$GITHUB_PATH"
+          fi
+
+      - name: Show what got installed
+        shell: bash
+        run: |
+          python -VV
+          python -c "import skia, imageio_ffmpeg; print('skia', skia.__version__)"
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Architectural boundaries
+        run: lint-imports
+
+      - name: Tests
+        run: pytest -q
+
+      - name: Render the example end to end
+        run: slate render examples/hello.py -q low -o out
+
+      - name: Upload the rendered example
+        if: matrix.os == 'ubuntu-latest' && matrix.python == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: hello-render
+          path: out/hello.mp4
+          if-no-files-found: error
